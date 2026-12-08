@@ -1,10 +1,8 @@
 # Акустические экраны: распространение и поглощение звука
 
-[Описание проекта (HTML)](http://10.149.206.202/403-group-26-27/acoustic-screens/raw/branch/master/description.html)
+[Описание проекта (HTML)](master/description.html)
 
 [Входные данные](inputs/r4/)
-
-[Общий интерфейс INMOST — закреплённая версия](http://10.149.206.202/403-group-26-27/course-inmost/src/commit/edf5241127256c144a7fcdc375ac62bb06d434bb)
 
 ## Запуск и проверка
 
