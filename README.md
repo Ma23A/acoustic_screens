@@ -1,6 +1,6 @@
 # Акустические экраны: распространение и поглощение звука
 
-[Описание проекта (HTML)](master/description.html)
+[Описание проекта (HTML)](acoustic_screens/description.html)
 
 [Входные данные](inputs/r4/)
 
