@@ -1,0 +1,10 @@
+warning: unused dependency `serde`
+  --> Cargo.toml:12:1
+   |
+12 | serde = { version = "1", features = ["derive"] }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `serde`
+warning: `screens_rust` (manifest) generated 1 warning
+    Finished `release` profile [optimized] target(s) in 0.12s

@@ -1,0 +1,2 @@
+id=cavity t=1.000000 energy=0.9999965274 defect=1.383e-14 steps=512
+receiver0_mean_p=0.0000000000

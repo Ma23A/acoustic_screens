@@ -1,0 +1,8 @@
+MISSING legendre_reproduction
+MISSING mass_orthogonality
+MISSING element_derivatives
+FOUND standing_wave
+MISSING spatial_refinement
+FOUND temporal_refinement
+MISSING integrated_budget_defect
+MISSING backend_agreement

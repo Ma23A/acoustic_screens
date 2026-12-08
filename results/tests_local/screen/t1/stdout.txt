@@ -1,0 +1,2 @@
+id=screen_pulse_rigid t=6.000000 energy=0.0000022058 defect=2.558e-13 steps=3072
+receiver0_mean_p=0.0004391237

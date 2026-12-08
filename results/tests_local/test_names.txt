@@ -1,0 +1,239 @@
+warning: unused dependency `serde`
+  --> Cargo.toml:12:1
+   |
+12 | serde = { version = "1", features = ["derive"] }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `serde`
+warning: `screens_rust` (manifest) generated 1 warning
+    Finished `release` profile [optimized] target(s) in 0.08s
+     Running unittests src/lib.rs (target/release/build/screens_rust/e92ce9d74134e89c/out/screens_rust-e92ce9d74134e89c)
+0 tests, 0 benchmarks
+     Running unittests src/main.rs (target/release/build/screens_rust/04fb277b6f92d94c/out/screens_rust-04fb277b6f92d94c)
+0 tests, 0 benchmarks
+     Running tests/acceptance_tests.rs (target/release/build/screens_rust/6e18e54394a984cb/out/acceptance_tests-6e18e54394a984cb)
+cavity_converges_on_refinement_and_is_thread_invariant: test
+full_screen_pulse_with_and_without_screen: test
+interface_packet_tests_both_reflection_signs_and_different_wave_speeds: test
+nonuniform_grid_with_a_material_jump_preserves_constant_pressure: test
+two_material_screen_restarts_during_forcing: test
+two_material_source_projection_matches_higher_order_quadrature: test
+vertical_packet_moves_in_negative_y_in_the_initial_state: test
+
+7 tests, 0 benchmarks
+     Running tests/attributes_tests.rs (target/release/build/screens_rust/e0b1d4888df47d01/out/attributes_tests-e0b1d4888df47d01)
+duplicate_canonical_is_rejected: test
+interior_side_without_neighbor_is_rejected: test
+non_finite_mode_is_rejected: test
+permuted_records_keep_canonical_fields: test
+
+4 tests, 0 benchmarks
+     Running tests/b_audit.rs (target/release/build/screens_rust/6b3591d32c430173/out/b_audit-6b3591d32c430173)
+absorbing_face_splits_db_and_do: test
+constant_pressure_cancels_on_rigid_box: test
+face_rhs_is_thread_invariant: test
+pulse_source_semidiscrete_residual: test
+receiver_mean_matches_area_weights: test
+rigid_wall_loss_is_l_z_un_squared: test
+standing_wave_error_at_final_time: test
+
+7 tests, 0 benchmarks
+     Running tests/basis_tests.rs (target/release/build/screens_rust/0f6b4c230df9977a/out/basis_tests-0f6b4c230df9977a)
+constant_mode: test
+mixed_mode: test
+test_basis_derivative_eta: test
+test_basis_derivative_xi: test
+
+4 tests, 0 benchmarks
+     Running tests/boundary_tests.rs (target/release/build/screens_rust/d733bf76f6ef780b/out/boundary_tests-d733bf76f6ef780b)
+absorbing_halves_outgoing_characteristic: test
+boundary_loss_formulas: test
+rigid_sets_zero_outward_speed: test
+
+3 tests, 0 benchmarks
+     Running tests/case_tests.rs (target/release/build/screens_rust/568bf41da6a0567c/out/case_tests-568bf41da6a0567c)
+parses_cavity_v1_and_builds_grid: test
+parses_interface_and_two_material_cases: test
+parses_screen_pulse_v1_and_excludes_screen: test
+rejects_a_planar_packet_with_a_bad_direction: test
+rejects_unknown_key: test
+
+5 tests, 0 benchmarks
+     Running tests/checkpoint_tests.rs (target/release/build/screens_rust/e64edd806f310445/out/checkpoint_tests-e64edd806f310445)
+bad_magic_truncation_and_nan_are_rejected: test
+canonical_index_outside_grid_is_rejected: test
+canonical_numbers_must_increase_and_a_repeat_is_not_the_same_error: test
+collective_writes_cover_an_empty_rank: test
+encode_roundtrip_sorts_by_canonical_number: test
+missing_rank_is_an_incomplete_collective_call: test
+
+6 tests, 0 benchmarks
+     Running tests/distributed_faces_tests.rs (target/release/build/screens_rust/78f3b6b66afe7cfe/out/distributed_faces_tests-78f3b6b66afe7cfe)
+split_ranks_reproduce_the_serial_face_rhs: test
+stale_ghost_changes_the_interface_flux: test
+
+2 tests, 0 benchmarks
+     Running tests/distributed_solver_tests.rs (target/release/build/screens_rust/654bb4af600b0505/out/distributed_solver_tests-654bb4af600b0505)
+empty_strip_still_matches_the_serial_step: test
+one_step_exchanges_once_per_rk4_stage: test
+restart_from_two_ranks_to_three_matches_the_continuous_run: test
+screen_pulse_matches_across_strips: test
+strips_match_the_serial_cavity: test
+too_many_ranks_fail_before_the_step: test
+
+6 tests, 0 benchmarks
+     Running tests/element_tests.rs (target/release/build/screens_rust/7600afe6106028af/out/element_tests-7600afe6106028af)
+all_mass_and_derivative_entries_match_exact_polynomial_integrals: test
+reproduces_all_nine_modes_and_their_ordered_side_traces: test
+
+2 tests, 0 benchmarks
+     Running tests/exchange_tests.rs (target/release/build/screens_rust/f5a80cf79b29471c/out/exchange_tests-f5a80cf79b29471c)
+every_rk4_stage_has_the_same_partners: test
+sync_copies_owned_trace_into_the_neighbor: test
+
+2 tests, 0 benchmarks
+     Running tests/faces_tests.rs (target/release/build/screens_rust/f777c8c546739989/out/faces_tests-f777c8c546739989)
+constant_pressure_jump_face_lift_matches_description: test
+side_reference_matches_description: test
+
+2 tests, 0 benchmarks
+     Running tests/fault_tests.rs (target/release/build/screens_rust/7fd32d34dbef85a4/out/fault_tests-7fd32d34dbef85a4)
+clean_ranks_continue: test
+one_rank_fault_is_shared: test
+
+2 tests, 0 benchmarks
+     Running tests/first_touch_tests.rs (target/release/build/screens_rust/3c9a190b851fe20d/out/first_touch_tests-3c9a190b851fe20d)
+chunk_work_uses_the_same_ranges: test
+cpu_list_parses_ranges: test
+distinct_nodes_count_unique_ids: test
+first_touch_writers_follow_chunk_ranges: test
+placement_sample_reports_real_cpus: test
+
+5 tests, 0 benchmarks
+     Running tests/flux_tests.rs (target/release/build/screens_rust/bdf9b4c749c00d19/out/flux_tests-bdf9b4c749c00d19)
+continuous_state_reproduces_itself: test
+description_example_constant_jump: test
+dissipation_positive_for_pressure_jump: test
+impedance_and_sound_speed: test
+interior_flux_from_velocity_projects_onto_normal: test
+non_positive_impedance_panics: test
+normal_speed_and_canonical_normal: test
+oriented_pressure_vector_flips_with_owner: test
+
+8 tests, 0 benchmarks
+     Running tests/geometry_tests.rs (target/release/build/screens_rust/d562fcea73f2ffc0/out/geometry_tests-d562fcea73f2ffc0)
+cell_center_basic: test
+cell_size_basic: test
+constant_mode_has_zero_gradient: test
+jacobian_matches_formula: test
+mapping_roundtrip: test
+physical_derivatives_mode4: test
+physical_to_reference_corners: test
+reference_to_physical_corners: test
+
+8 tests, 0 benchmarks
+     Running tests/grid_tests.rs (target/release/build/screens_rust/db101d177fd04cd7/out/grid_tests-db101d177fd04cd7)
+active_mask_matches_active_count: test
+cavity_grid_counts_and_canonical_ids: test
+narrow_cells_on_a_material_boundary_use_their_own_bounds: test
+non_increasing_xfaces_panics: test
+screen_excludes_four_cells_and_builds_faces: test
+
+5 tests, 0 benchmarks
+     Running tests/hunt_tests.rs (target/release/build/screens_rust/2035d842e8028a7b/out/hunt_tests-2035d842e8028a7b)
+boundary_code_follows_the_outward_normal_of_the_active_cell: test
+full_height_screen_splits_the_cavity_into_independent_parts: test
+horizontal_pressure_jump_uses_the_vertical_normal: test
+left_going_packet_moves_toward_smaller_x: test
+linear_pressure_accelerates_only_the_mean_horizontal_velocity: test
+observation_window_keeps_both_ends_after_subdivision: test
+screen_face_uses_the_outward_code_of_the_neighbor: test
+tangential_jump_does_not_enter_the_normal_flux: test
+upward_packet_reflects_from_a_horizontal_interface: test
+
+9 tests, 0 benchmarks
+     Running tests/input_failures_tests.rs (target/release/build/screens_rust/490b7744d071c75d/out/input_failures_tests-490b7744d071c75d)
+checkpoint_rejects_self_inconsistent_sizes_and_numeric_payload: test
+cli_checkpoint_file_resumes_at_the_correct_absolute_step: test
+cli_fails_cleanly_on_bad_options_and_unsupported_cases: test
+excessive_number_of_steps_is_rejected_after_cfl_refinement: test
+malformed_case_returns_errors_instead_of_panicking_or_silently_truncating: test
+non_finite_diagnostics_cannot_look_like_agreement: test
+restored_checkpoint_rejects_changes_to_case_even_when_labels_and_grid_size_match: test
+
+7 tests, 0 benchmarks
+     Running tests/interface_tests.rs (target/release/build/screens_rust/cdd67cfd392f0a0c/out/interface_tests-cdd67cfd392f0a0c)
+bump_integrals_match_the_closed_form: test
+interface_packet_splits_with_the_expected_signs: test
+observers_recover_prescribed_integrals: test
+pressure_integral_uses_only_the_mean_mode: test
+split_packet_centers_for_the_interface_case: test
+two_material_coefficients_of_the_reference_pair: test
+
+6 tests, 0 benchmarks
+     Running tests/mass_tests.rs (target/release/build/screens_rust/f60728ec9c61e667/out/mass_tests-f60728ec9c61e667)
+all_masses_use_mode_ordering: test
+degenerate_cell_panics: test
+invalid_mode_panics: test
+inverse_masses_divide_rhs_by_physical_mass: test
+modal_masses_match_reference_values: test
+physical_masses_include_material_parameters: test
+
+6 tests, 0 benchmarks
+     Running tests/material_tests.rs (target/release/build/screens_rust/3b72e4e8df13485a/out/material_tests-3b72e4e8df13485a)
+pressure_rate_scales_with_bulk_and_velocity_with_inverse_density: test
+rates_match_inverse_physical_mass: test
+
+2 tests, 0 benchmarks
+     Running tests/parallel_cells_tests.rs (target/release/build/screens_rust/438945702d006544/out/parallel_cells_tests-438945702d006544)
+acoustic_energy_matches_formula_and_is_thread_invariant: test
+for_each_cell_mut_writes_only_owned_slices: test
+inactive_cells_are_skipped: test
+inverse_mass_matches_element_helpers: test
+parallel_volume_assembly_matches_one_thread: test
+volume_rhs_matches_element_reference: test
+
+6 tests, 0 benchmarks
+     Running tests/quadrature_tests.rs (target/release/build/screens_rust/5c949a6492ba8598/out/quadrature_tests-5c949a6492ba8598)
+face_weights_match_formula: test
+gauss_nodes_and_weights_match_formula: test
+integrate_basis_squared_matches_modal_mass: test
+integrate_constant_gives_area: test
+invalid_gauss_index_panics: test
+volume_weight_matches_product_formula: test
+volume_weights_sum_to_cell_area: test
+
+7 tests, 0 benchmarks
+     Running tests/rk4_tests.rs (target/release/build/screens_rust/a0c41fcb7b8aef97/out/rk4_tests-a0c41fcb7b8aef97)
+critical_dt_and_subdivision_follow_description: test
+non_positive_dt_panics: test
+stage_budget_matches_independent_rk4_weights: test
+stage_times_use_half_steps: test
+stage_weights_match_classic_rk4: test
+temporal_refinement_harmonic_ode: test
+
+6 tests, 0 benchmarks
+     Running tests/solver_tests.rs (target/release/build/screens_rust/baafbccac5f13755/out/solver_tests-baafbccac5f13755)
+bump_and_pulse_source_formulas: test
+cavity_short_run_keeps_energy_and_threads_agree: test
+screen_pulse_builds_and_advances: test
+
+3 tests, 0 benchmarks
+     Running tests/strips_tests.rs (target/release/build/screens_rust/45e83abe3cafe78a/out/strips_tests-45e83abe3cafe78a)
+bounds_cover_the_columns_without_gaps: test
+neighboring_strips_exchange_the_cut_column: test
+screen_can_leave_a_rank_without_cells: test
+
+3 tests, 0 benchmarks
+     Running tests/volume_tests.rs (target/release/build/screens_rust/608a79eb48150276/out/volume_tests-608a79eb48150276)
+constant_test_mode_gives_zero_pressure_volume_term: test
+derivative_matrices_match_direct_quadrature: test
+evaluate_field_reconstructs_linear_combination: test
+pressure_volume_term_matches_matrix_product: test
+source_load_for_constant_source_matches_mass: test
+velocity_volume_terms_match_matrix_product: test
+
+6 tests, 0 benchmarks
+   Doc-tests screens_rust
+0 tests, 0 benchmarks

@@ -1,0 +1,70 @@
+[
+  {
+    "threads": 1,
+    "repeats": 5,
+    "mean_seconds": 1.264,
+    "min_seconds": 1.1,
+    "max_seconds": 1.42,
+    "stdev_seconds": 0.1308816259067712,
+    "speedup": 1.0,
+    "efficiency": 1.0,
+    "raw_seconds": [
+      1.42,
+      1.1,
+      1.16,
+      1.31,
+      1.33
+    ]
+  },
+  {
+    "threads": 2,
+    "repeats": 5,
+    "mean_seconds": 0.856,
+    "min_seconds": 0.78,
+    "max_seconds": 0.9,
+    "stdev_seconds": 0.049799598391954934,
+    "speedup": 1.4766355140186915,
+    "efficiency": 0.7383177570093458,
+    "raw_seconds": [
+      0.9,
+      0.86,
+      0.9,
+      0.84,
+      0.78
+    ]
+  },
+  {
+    "threads": 4,
+    "repeats": 5,
+    "mean_seconds": 0.542,
+    "min_seconds": 0.53,
+    "max_seconds": 0.55,
+    "stdev_seconds": 0.008366600265340763,
+    "speedup": 2.3321033210332103,
+    "efficiency": 0.5830258302583026,
+    "raw_seconds": [
+      0.55,
+      0.55,
+      0.54,
+      0.54,
+      0.53
+    ]
+  },
+  {
+    "threads": 8,
+    "repeats": 5,
+    "mean_seconds": 0.536,
+    "min_seconds": 0.52,
+    "max_seconds": 0.56,
+    "stdev_seconds": 0.018165902124584965,
+    "speedup": 2.3582089552238803,
+    "efficiency": 0.29477611940298504,
+    "raw_seconds": [
+      0.56,
+      0.52,
+      0.55,
+      0.52,
+      0.53
+    ]
+  }
+]
