@@ -1,0 +1,16 @@
+[package]
+name = "screens_rust"
+version = "0.1.0"
+edition = "2021"
+description = "Акустические экраны: распространение и поглощение звука (DG / RK4)"
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+rayon = "1"
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
+
+[dev-dependencies]
+approx = "0.5"

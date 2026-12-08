@@ -1,0 +1,21 @@
+# Учебный вход. Критерии проверки заданы в самостоятельном задании R4.
+version 1
+id task10_screen_two_material_step
+epoch two
+xfaces 65 -4.0 -3.875 -3.75 -3.625 -3.5 -3.375 -3.25 -3.125 -3.0 -2.875 -2.75 -2.625 -2.5 -2.375 -2.25 -2.125 -2.0 -1.875 -1.75 -1.625 -1.5 -1.375 -1.25 -1.125 -1.0 -0.875 -0.75 -0.625 -0.5 -0.375 -0.25 -0.125 0.0 0.125 0.25 0.375 0.5 0.625 0.75 0.875 1.0 1.125 1.25 1.375 1.5 1.625 1.75 1.875 2.0 2.125 2.25 2.375 2.5 2.625 2.75 2.875 3.0 3.125 3.25 3.375 3.5 3.625 3.75 3.875 4.0
+yfaces 5 0 .25 .5 .75 1
+screen rect 24 26 1 3
+materials 2 -4 0 0 1 1 1 0 4 0 1 2 2
+outer_boundary 2 2 1 1
+screen_boundary 1 1 1 1
+outer_coat 0 0 0 0 0 0 0 0 0 0 0 0
+screen_coat 0 0 0 0 0 0 0 0 0 0 0 0
+initial zero
+source pulse 1 bump -2 0.5 .5 .25 1
+units 3 length normalized_length time normalized_time pressure normalized_pressure
+scales 1 1 1
+omega 0
+receivers 2 -1.5 -1 0 1 1 1.5 0 1
+time 0.00390625 3 768 0 768
+limits_abs 7 reflection .01 transmission .01 balance .015 backend 1e-11 energy_residual 1e-7 pressure_receiver 1e-11 budget 1e-11
+limits_rel 7 reflection 0 transmission 0 balance 0 backend 0 energy_residual 0 pressure_receiver 0 budget 0
